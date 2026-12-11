@@ -284,15 +284,20 @@ export const companyManagement: TeamMember[] = [
     role: "Chief Operating Officer (COO)",
   },
   {
-    imageSrc: "/images/CFO-Syed-Hasan-Atif.jpg",
-    name: "Syed Hasan Atif",
-    role: "Chief Financial Officer (CFO)",
-  },
-  {
     imageSrc: "/images/Muhammad-Adil.jpg",
     name: "Muhammad Adil",
-    role: "Company Secretary (CS)/DyCFO",
+    role: "Chief Financial Officer (CFO) & Company Secretary",
   },
+  // {
+  //   imageSrc: "/images/CFO-Syed-Hasan-Atif.jpg",
+  //   name: "Syed Hasan Atif",
+  //   role: "Chief Financial Officer (CFO)",
+  // },
+  // {
+  //   imageSrc: "/images/Muhammad-Adil.jpg",
+  //   name: "Muhammad Adil",
+  //   role: "Company Secretary (CS)/DyCFO",
+  // },
 ];
 
 /** All unique members for homepage one-grid section */
